@@ -1,0 +1,12 @@
+{
+  "photo": "photo.jpg",
+  "out": "parallax.mkv",
+  "frames": 50,
+  "fps": 30,
+  "focus": [0.18, 0.55],
+  "amp": 0.02,
+  "dir": [1.0, 0.0],
+  "dolly": 0.18,
+  "overscan": 1.08,
+  "workers": 8
+}

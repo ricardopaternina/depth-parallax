@@ -1,0 +1,10 @@
+# Heavy, local-only
+venv/
+models/
+__pycache__/
+
+# Renders and depth caches
+*.mkv
+*.mp4
+*.nut
+*_depth.png
